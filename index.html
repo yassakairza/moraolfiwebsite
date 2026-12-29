@@ -98,6 +98,9 @@
     .duo p.besar { max-width: 40ch; font-size: clamp(1.15rem, 1.8vw, 1.4rem); line-height: 1.5; font-weight: 600; }
     .duo .gambar { display: grid; place-items: end center; padding-bottom: 0; background: var(--oranye); overflow: hidden; }
     .duo .gambar img { width: 92%; margin-bottom: -6%; }
+    .duo .moranesia-gambar { place-items: end center; padding: 90px 24px 24px; background: var(--hijau); }
+    .duo .moranesia-gambar img { width: min(100%, 520px); margin-bottom: 0; }
+    @media (max-width: 640px) { .duo .moranesia-gambar { padding-top: 118px; } }
     .gelembung { position: absolute; top: 22px; right: 22px; max-width: 13ch; padding: 10px 14px; background: var(--putih); border: var(--garis) solid var(--tinta); border-radius: 22px; font: 500 1rem/1.25 var(--display); text-align: center; }
     .gelembung::after { content: ""; position: absolute; left: 24%; bottom: -16px; width: 22px; height: 18px; background: var(--putih); border-right: var(--garis) solid var(--tinta); border-bottom: var(--garis) solid var(--tinta); transform: skewX(35deg) rotate(10deg); }
 
@@ -243,6 +246,7 @@
         <li><a href="#content">Content Making</a></li>
         <li><a href="#market">Merchandise</a></li>
         <li><a href="games.html">Games</a></li>
+        <li><a href="#moranesia">Moranesia</a></li>
         <li><a href="#exhibitions">Exhibition</a></li>
         <li><a href="#potential">IP Potential</a></li>
       </ul>
@@ -342,6 +346,25 @@
             <article><h3>Art Market</h3><p>Has been invited to participate in various events sponsored by private sectors, art communities, and government programs</p></article>
             <article class="toko"><div><h3>Online Store</h3><p>Get Mora &amp; Olfi merchandise anytime through our official online store</p></div><a class="tombol tombol-isi" href="https://shopee.co.id/moraolfi.store" target="_blank" rel="noopener noreferrer">Visit our Shopee store</a></article>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MORANESIA: the board game ============ -->
+    <section class="bab wrap" id="moranesia" aria-labelledby="moranesia-title">
+      <div class="duo">
+        <div class="panel titik">
+          <p class="narasi">Meanwhile, on the game table…</p>
+          <h2 class="judul" id="moranesia-title" style="margin-top:22px">Moranesia, the board game</h2>
+          <p class="besar">Set in Mora’s neighborhood, Mora and the other local cats act like they own the place, while a security guard tries to catch them.</p>
+          <p style="max-width:44ch;margin-top:16px">Play as Mora, Sulthan, Kiga or Naycatla, or as the guards Zafira and Olfi. Two to six players. The tabletop version is in development, and the web version is free to play on any phone, no sign-up needed.</p>
+          <div class="aksi" style="justify-content:flex-start;margin-top:26px">
+            <a class="tombol tombol-isi" href="https://moranesia.vercel.app/" target="_blank" rel="noopener noreferrer">Play the free demo</a>
+          </div>
+        </div>
+        <div class="panel gambar moranesia-gambar">
+          <p class="gelembung">Cats vs. security guard</p>
+          <img src="img/moranesia-tokoh.webp" alt="The six Moranesia player pieces: Kiga, Naycatla, Sulthan, Mora, Zafira and Olfi" width="1281" height="1040" loading="lazy">
         </div>
       </div>
     </section>
